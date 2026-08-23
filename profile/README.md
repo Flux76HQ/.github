@@ -47,9 +47,8 @@ The name is a small time-travel wink; the philosophy is dead serious: **build th
 
 ## Elsewhere
 
-- 🌐 Website — flux76.com *(coming soon)*
+- 🌐 Website — [flux76.com](https://flux76.com)
 - 🦋 Bluesky — [@flux76hq](https://bsky.app/)
-- 💬 Discord — *invite coming soon*
 
 <div align="center">
 
